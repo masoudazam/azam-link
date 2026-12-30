@@ -1,0 +1,5 @@
+# Local and generated files
+_site/
+.jekyll-cache/
+.DS_Store
+Thumbs.db
